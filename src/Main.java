@@ -27,7 +27,7 @@ public class Main {
 
     //Task 3 - method
     public static void determiningDeliveryTime(int deliveryDistance){
-        if (deliveryDistance <= 20) {
+        if (deliveryDistance <=  && deliveryDistance > 0) {
             System.out.println("Потребуется один день");
         } else if (deliveryDistance > 20 && deliveryDistance <= 60) {
             System.out.println("Потребуется 2 дня на доставку");
